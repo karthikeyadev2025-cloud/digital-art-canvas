@@ -1,0 +1,34 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Logs & runtime
+/application/logs/*
+!/application/logs/index.html
+/webhook.log
+*.log
+
+# Uploads (user-generated content)
+/uploads/*
+!/uploads/*/
+!/uploads/**/index.html
+
+# Build outputs
+/dist/
+
+# Updater drop-ins
+/Updates/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+
+# Demo content (heavy, regenerated)
+/assets/front_end/modern/demo/*
